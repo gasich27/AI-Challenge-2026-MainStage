@@ -4,11 +4,10 @@ archive/cnn_baseline.ipynb,39,30,,Сохранённые выводы относ
 archive/cnn_mesh_fusion.ipynb,16,13,,Сохранённые выводы относятся к предыдущим запускам. После рефакторинга полное обучение не повторялось.
 archive/eda.ipynb,20,18,,Сохранённые выводы относятся к предыдущим запускам. После рефакторинга полное обучение не повторялось.
 archive/pointnetpp_baseline.ipynb,15,7,,Сохранённые выводы относятся к предыдущим запускам. После рефакторинга полное обучение не повторялось.
-labels/artifacts/artifacts_dinov2.ipynb,7,0,"binary_metrics, split_indices",Сохранённые выводы относятся к предыдущим запускам. После рефакторинга полное обучение не повторялось.
-labels/artifacts/artifacts_errors.ipynb,6,0,,Сохранённые выводы относятся к предыдущим запускам. После рефакторинга полное обучение не повторялось.
-labels/artifacts/artifacts_examples.ipynb,4,3,,Сохранённые выводы относятся к предыдущим запускам. После рефакторинга полное обучение не повторялось.
-labels/artifacts/artifacts_geometry.ipynb,8,0,"binary_metrics, split_indices",Сохранённые выводы относятся к предыдущим запускам. После рефакторинга полное обучение не повторялось.
-labels/artifacts/artifacts_mil.ipynb,8,0,split_indices,"Подготовлен, обучение MIL ещё не запускалось."
+labels/artifacts/artifacts_dinov2.ipynb,6,0,"binary_metrics, split_indices",Исходный опыт с DINOv2 и геометрией.
+labels/artifacts/artifacts_dinov2_test.ipynb,4,3,split_indices,Выполнена оценка на internal test.
+labels/artifacts/artifacts_geometry.ipynb,7,0,"binary_metrics, split_indices",Baseline на геометрических признаках.
+labels/artifacts/artifacts_mil.ipynb,11,9,,Выполнен опыт с визуальным MIL на validation.
 labels/lowpoly/lowpoly_dinov2.ipynb,8,5,binary_metrics,Сохранённые выводы относятся к предыдущим запускам. После рефакторинга полное обучение не повторялось.
 labels/lowpoly/lowpoly_dinov2_test.ipynb,6,4,binary_metrics,Сохранённые выводы относятся к предыдущим запускам. После рефакторинга полное обучение не повторялось.
 labels/lowpoly/lowpoly_geometry.ipynb,13,11,binary_metrics,Сохранённые выводы относятся к предыдущим запускам. После рефакторинга полное обучение не повторялось.

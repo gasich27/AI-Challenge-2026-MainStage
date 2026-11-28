@@ -8,7 +8,7 @@
 
 ## Данные и метрика
 
-Всего 8964 объекта: **6259 train / 1361 validation / 1344 internal test**. Модель и порог выбираем по validation. Test уже смотрели для simple, lowpoly и noisy, но пороги по нему не подбираем.
+Всего 8964 объекта: **6259 train / 1361 validation / 1344 internal test**. Модель и порог выбираем по validation.
 
 $$F1=\frac{2TP}{2TP+FP+FN}.$$
 
@@ -39,7 +39,7 @@ $$score=10F1_{quality}+10F1_{defects,weighted}.$$
 | [simple](labels/simple/README.md) | ResNet18 + CatBoost | .7090 | DINOv2 + прежняя связка | .7261 | +.0171 | .7223 |
 | [lowpoly](labels/lowpoly/README.md) | ResNet18 + CatBoost | .5464 | DINOv2 + геометрия | .6383 | +.0919 | .6012 |
 | [noisy](labels/noisy/README.md) | ResNet18 + CatBoost | .8060 | DINOv2 + геометрия | .8301 | +.0241 | .8385 |
-| [artifacts](labels/artifacts/README.md) | ResNet18 + CatBoost | .3153 | DINOv2 + геометрия | .3717 | +.0564 | — |
+| [artifacts](labels/artifacts/README.md) | ResNet18 + CatBoost | .3153 | DINOv2 + геометрия | .3717 | +.0564 | .2831 |
 
 Идеи, графики и результаты опытов — в README каждой метки. Остальные метки пока проверены только в общей модели.
 
