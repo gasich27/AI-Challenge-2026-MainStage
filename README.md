@@ -41,6 +41,7 @@ $$score=10F1_{quality}+10F1_{defects,weighted}.$$
 | [noisy](labels/noisy/README.md) | ResNet18 + CatBoost | .8060 | DINOv2 + геометрия | .8301 | +.0241 | .8385 |
 | [artifacts](labels/artifacts/README.md) | ResNet18 + CatBoost | .3153 | DINOv2 + геометрия | .3717 | +.0564 | .2831 |
 | [open](labels/open/README.md) | ResNet18 + CatBoost | .3247 | 75% DINOv2 + 25% топологии | .3470 | +.0223 | .2684 |
+| [abstract](labels/abstract/README.md) | ResNet18 + CatBoost | .7520 | DINOv2, среднее по ракурсам + логистическая регрессия | .7590 | +.0070 | — |
 
 Идеи, графики и результаты опытов — в README каждой метки. Остальные метки пока проверены только в общей модели.
 
